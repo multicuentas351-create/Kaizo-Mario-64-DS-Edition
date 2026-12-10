@@ -1,5 +1,9 @@
 # Kaizo-Mario-64-DS-Edition
 A fan-made Kaizo ROM hack of Super Mario 64 DS. Course 1 available now. Distributed as an XDelta patch only.
+## Download / Descargar
+
+[Download Kaizo Mario 64 DS Edition v0.1.0](https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.1.0/KaizoMari64Ds.xdelta)
+
 Kaizo Mario 64 DS Edition
 
 Course 1 — Public Beta v0.1.0
@@ -25,9 +29,8 @@ Current progress
 Installation
 
 1. Obtain your own compatible European copy of Super Mario 64 DS.
-2. Download the XDelta patch from the Releases section once available.
+2. Download the XDelta patch from the Releases section.
 3. Apply the patch using a compatible ROM patching tool.
-4. https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.1.0/KaizoMari64Ds.xdelta?utm_source=chatgpt.com
 5. Open the patched ROM in your Nintendo DS emulator.
 
 
@@ -54,9 +57,8 @@ Progreso actual
 Instalación
 
 1. Utiliza tu propia copia europea compatible de Super Mario 64 DS.
-2. Descarga el parche XDelta desde la sección Releases cuando esté disponible.
+2. Descarga el parche XDelta desde la sección Releases.
 3. Aplica el parche utilizando una herramienta compatible.
-4. https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.1.0/KaizoMari64Ds.xdelta?utm_source=chatgpt.com
 5. Abre la ROM modificada en tu emulador de Nintendo DS.
 
 ---
