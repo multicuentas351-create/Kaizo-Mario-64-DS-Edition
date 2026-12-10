@@ -27,7 +27,9 @@ Installation
 1. Obtain your own compatible European copy of Super Mario 64 DS.
 2. Download the XDelta patch from the Releases section once available.
 3. Apply the patch using a compatible ROM patching tool.
-4. Open the patched ROM in your Nintendo DS emulator.
+4. https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.1.0/KaizoMari64Ds.xdelta?utm_source=chatgpt.com
+5. Open the patched ROM in your Nintendo DS emulator.
+
 
 ---
 
@@ -54,7 +56,8 @@ Instalación
 1. Utiliza tu propia copia europea compatible de Super Mario 64 DS.
 2. Descarga el parche XDelta desde la sección Releases cuando esté disponible.
 3. Aplica el parche utilizando una herramienta compatible.
-4. Abre la ROM modificada en tu emulador de Nintendo DS.
+4. https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.1.0/KaizoMari64Ds.xdelta?utm_source=chatgpt.com
+5. Abre la ROM modificada en tu emulador de Nintendo DS.
 
 ---
 
