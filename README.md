@@ -20,6 +20,7 @@ Current progress
 - Redesigned secret locations.
 - Mission-specific challenges.
 - Tested on DraStic for Android.
+- Tested on Melonds for Android.
 
 Installation
 
@@ -46,6 +47,7 @@ Progreso actual
 - Secretos reubicados.
 - Desafíos exclusivos por misión.
 - Probado en DraStic para Android.
+- Probado en Melonds para Android.
 
 Instalación
 
