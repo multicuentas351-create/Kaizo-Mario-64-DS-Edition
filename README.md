@@ -10,7 +10,8 @@ Download / Descargar
 
 "Download Kaizo Mario 64 DS Edition — Releases" (https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases)
 
-Public Beta v0.2.0 — Course 2 Update
+Public Beta v0.2.0 — Course 2 Update —
+https://github.com/multicuentas351-create/Kaizo-Mario-64-DS-Edition/releases/download/v0.2.0/Kaizo_Mario_64_DS_Course_2_Test_170.xdelta
 
 ---
 
